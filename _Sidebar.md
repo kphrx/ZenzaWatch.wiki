@@ -5,5 +5,7 @@
 - [[上級者用設定|CHANGELOG of ZenzaAdvancedSettings.user.js]]
 
 ## API
-- 再生リストAPI
+
+### NVAPI
+- 再生リストAPI (`/v1/playlist`)
   - [[おすすめ動画|Playlist API (Recommendation)]]
