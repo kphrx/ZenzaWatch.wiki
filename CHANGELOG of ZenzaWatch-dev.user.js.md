@@ -1,4 +1,5 @@
-## [ZenzaWatch DEV版](../blob/playlist-deploy/dist/ZenzaWatch-dev.user.js) (fix playlist版)
+[Install link](../raw/playlist-deploy/dist/ZenzaWatch-dev.user.js)
+
 - [[segabito/ZenzaWatch#25](/segabito/ZenzaWatch/pull/25)] 廃止されたコンテンツ検索API等の代わりにplaylist APIを叩くように変更
 - [[segabito/ZenzaWatch#24](/segabito/ZenzaWatch/pull/24)] マイページ/ユーザーページのURLの変更を維持するように変更
 - [設定のインポートができない問題を修正](/segabito/ZenzaWatch/compare/master...kphrx:fix-import-json)
@@ -41,23 +42,3 @@
 - [ニコレポで[Zen]ボタンなしで開く機能が効かなくなったのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/override-watch-link)
 - [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel)
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
-
-
-## [MylistPocket](../blob/playlist-deploy/dist/MylistPocket.user.js)
-- [廃止されたAPIを叩く`DeflistApiLoader`を`MylistApiLoader`に置き換え](/segabito/ZenzaWatch/compare/master...kphrx:fix-mylistpocket)
-- [シリーズへのショートコードをリンクにする](/segabito/ZenzaWatch/compare/master...kphrx:feat/series-link-on-mylistpocket-info-view)
-- 死んでいる古い画像を修正
-- 日本語判定を修正
-  - 「新コメントサーバーに移行」に含まれる
-
-
-## [ZenzaWatch HLS Support](../blob/playlist-deploy/dist/ZenzaHLS.user.js)
-- `lit-html`のアップデート
-- `lit`をUNPKGからではなくjsDelivr(esm.run)から読み込むように変更
-  - 「`lit-html`のアップデート」に依存
-
-
-## [ZenzaWatch 上級者用設定](../blob/playlist-deploy/dist/ZenzaAdvancedSettings.user.js)
-- [上級者設定を開くボタンを新マイページに溶け込むデザインに変更](/segabito/ZenzaWatch/compare/master...kphrx:advanced-button-style)
-- [上級者設定のダイアログを多重に作らないようにする](/segabito/ZenzaWatch/compare/master...kphrx:fix-advanced-setting-panel)
-
