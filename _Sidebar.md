@@ -1,4 +1,3 @@
-# ZenzaWatch wiki
 ## 上流からの変更
 - [[ZenzaWatch DEV版 fix-playlist|CHANGELOG of ZenzaWatch-dev.user.js]]
 - [[MylistPocket|CHANGELOG of MylistPocket.user.js]]
