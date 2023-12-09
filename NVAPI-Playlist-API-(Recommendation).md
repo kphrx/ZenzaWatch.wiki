@@ -4,15 +4,18 @@
 ```
 
 ## Endpoint
-`GET https://nvapi.nicovideo.jp/v1/playlist/recipe-id`
+`GET /v1/playlist/recipe-id`
 
-### Headers
+### Host
+`https://nvapi.nicovideo.jp/`
+
+## Headers
 |key|description|
 |---|---|
 |X-Frontend-Id|`_frontendId`パラメーターと同じ。ヘッダーかパラメーターか片方にあれば通る|
 |X-Frontend-Version|`_frontendVersion`パラメーターと同じ。無くても通る|
 
-### Query params
+## Query params
 |key|description|
 |---|---|
 |videoId|動画ID|
@@ -20,7 +23,7 @@
 |recipeVersion|`context.recipeVersion`|
 |site|公式プレイヤーでは`"niconico"`がハードコードされてる|
 
-#### ソースコード上であるけど使われてないやつ
+### ソースコード上であるけど使われてないやつ
 |key|description|
 |---|---|
 |page|ページネーションされた番号|
