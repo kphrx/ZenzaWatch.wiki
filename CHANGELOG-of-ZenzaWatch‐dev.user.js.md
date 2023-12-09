@@ -42,3 +42,5 @@
 - [ニコレポで[Zen]ボタンなしで開く機能が効かなくなったのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/override-watch-link)
 - [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel)
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
+- [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34))
+  - Smileサーバー関連のコードの削除
