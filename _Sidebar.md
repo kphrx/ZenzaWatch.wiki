@@ -8,4 +8,6 @@
 
 ### NVAPI
 - 再生リストAPI (`/v1/playlist`)
-  - [[おすすめ動画|Playlist API (Recommendation)]]
+  - [[おすすめ動画|NVAPI Playlist API (Recommendation)]]
+- Watch API (`/v1/watch`)
+  - [[Domandセッション作成|NVAPI Watch API (HLS access rights)]]
