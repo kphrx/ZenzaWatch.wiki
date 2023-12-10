@@ -44,3 +44,4 @@
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
 - [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34))
   - Smileサーバー関連のコードの削除
+  - シーンサムネイルのDMC、Domand両対応と内部モデルのリファクタリング
