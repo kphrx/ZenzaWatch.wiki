@@ -10,5 +10,5 @@
 - 再生リストAPI (`/v1/playlist`)
   - [[おすすめ動画リスト|NVAPI Playlist API (Recommendation)]]
 - Watch API (`/v1/watch`)
-  - [[Domandセッション作成|NVAPI Watch API (HLS access rights)]]
-  - [[Domandシーンサムネイルセッション作成|NVAPI Watch API (Storyboard access rights)]]
+  - [[動画セッション作成|NVAPI Watch API (HLS access rights)]]
+  - [[シーンサムネイルセッション作成|NVAPI Watch API (Storyboard access rights)]]
