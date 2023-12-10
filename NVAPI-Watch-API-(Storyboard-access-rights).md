@@ -28,7 +28,7 @@ empty
     "status": 201
   },
   "data": {
-    "contentUrl": "<hls_url>",
+    "contentUrl": "<storyboard_metadata_url>",
     "createTime": "<request_datetime>",
     "expireTime": "<request_datetime+1day>"
   }
