@@ -28,5 +28,20 @@
 }
 ```
 
+## Response Body
+```json
+{
+  "meta": {
+    "status": 201
+  },
+  "data": {
+    "contentUrl": "<hls_url>",
+    "createTime": "<request_datetime>",
+    "expireTime": "<request_datetime+1day>"
+  }
+}
+
+```
+
 ## 関連
 [【重要】ニコニコ動画／生放送のアップデートとニコニコプレミアム会員料金の改定について｜ニコニコインフォ](https://blog.nicovideo.jp/niconews/204439.html?ref=nicotop_1line_news#update_1)
