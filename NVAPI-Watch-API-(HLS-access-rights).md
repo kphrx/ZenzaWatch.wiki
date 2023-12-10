@@ -40,7 +40,6 @@
     "expireTime": "<request_datetime+1day>"
   }
 }
-
 ```
 
 ## 関連
