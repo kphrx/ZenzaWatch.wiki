@@ -45,3 +45,5 @@
 - [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34))
   - Smileサーバー関連のコードの削除
   - シーンサムネイルのDMC、Domand両対応と内部モデルのリファクタリング
+  - `Array.prototype.toSorted()` のために Chrome >=110, Firefox >=115 をサポート
+    - 過去バージョンでは `toSorted` をサポートするために [zenza-core-js.user.js](https://gist.github.com/kphrx/477fed73eb8446f9881fd9a6011b080a) が必要
