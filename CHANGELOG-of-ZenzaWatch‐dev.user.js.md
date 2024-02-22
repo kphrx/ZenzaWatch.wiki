@@ -43,6 +43,7 @@
 - [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel) ([#32](../issues/32))
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
 - [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34)) ([#37](../issues/37))
+  - HLS Support必須 ([Install link](../raw/playlist-deploy/dist/ZenzaHLS.user.js))
   - Smileサーバー関連のコードの削除
   - シーンサムネイルのDMC、Domand両対応と内部モデルのリファクタリング
   - `Array.prototype.toSorted()` のために Chrome >=110, Firefox >=115 をサポート
