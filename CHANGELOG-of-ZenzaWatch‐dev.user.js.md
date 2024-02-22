@@ -34,7 +34,7 @@
 - [ウィンドウサイズを変更した時などのヘッダーの高さの計算がズレていたのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/calc-overlay-video-info-header)
 - [`lit`をUNPKGからではなくjsDelivr(esm.run)から読み込むように変更](/kphrx/ZenzaWatch/compare/fix-videoinfo-render-error...chore/migrate-unpkg-to-jsdelivr)
   - 「`lit-html`のアップデート」に依存
-- [新コメントサーバーに移行](/kphrx/ZenzaWatch/compare/watch-api-data...fix/postkey-api)
+- [新コメントサーバーに移行](/kphrx/ZenzaWatch/compare/watch-api-data...fix/postkey-api) ([#35](../issues/35))
   - 「watch APIで得られる値の整理」に依存
   - 言語コードのフォーマットが変わってるので修正
     - 起動時に設定された言語を変換
@@ -42,7 +42,7 @@
 - [ニコレポで[Zen]ボタンなしで開く機能が効かなくなったのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/override-watch-link)
 - [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel)
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
-- [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34))
+- [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34)) ([#37](../issues/37))
   - Smileサーバー関連のコードの削除
   - シーンサムネイルのDMC、Domand両対応と内部モデルのリファクタリング
   - `Array.prototype.toSorted()` のために Chrome >=110, Firefox >=115 をサポート
