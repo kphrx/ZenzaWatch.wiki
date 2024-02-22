@@ -23,7 +23,7 @@
 - [niconico Darkmodeと併用時にコメント入力欄の文字が見えづらい問題の修正](/segabito/ZenzaWatch/compare/master...kphrx:fix-comment-input-with-niconico-darkmode) ([AyumuNekozuki/niconico-darkmode#111](/AyumuNekozuki/niconico-darkmode/issues/111))
 - [[segabito/ZenzaWatch#26](h/segabito/ZenzaWatch/pull/26)] 簡易検索に利用する検索APIをコンテンツ検索APIからスナップショット検索APIに置き換え
 - [動画説明で視認しづらい文字を見やすくするために影をつける](/segabito/ZenzaWatch/compare/master...kphrx:video-desc-test-shadow)
-- [諸機能のシリーズへのリンクに対応](/segabito/ZenzaWatch/compare/master...kphrx:video-desc-test-shadow)
+- [諸機能のシリーズへのリンクに対応](/segabito/ZenzaWatch/compare/master...kphrx:add-to-playlist-from-series-link)
   - 動画説明のシリーズへのリンクに「プレイリストで開く」ボタンを追加
   - クリップボードから開く機能にシリーズのリンクを追加
 - [シリーズのページで「連続再生」「シャッフル再生」ボタンを作る](/segabito/ZenzaWatch/compare/master...kphrx:feat/continuous-play-button-on-series)
@@ -32,7 +32,7 @@
 - [死んでいる古い画像を修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/blank-image)
 - [Safariでコントロールバーの設定ボタン等が表示外になる問題を修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/in-safari-wrong-line-break-of-video-control-bar)
 - [ウィンドウサイズを変更した時などのヘッダーの高さの計算がズレていたのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/calc-overlay-video-info-header)
-- [`lit`をUNPKGからではなくjsDelivr(esm.run)から読み込むように変更](/kphrx/ZenzaWatch/compare/fix-videoinfo-render-error...chore/migrate-unpkg-to-jsdelivr)
+- [`lit`をUNPKGからではなくjsDelivr(esm.run)から読み込むように変更](/kphrx/ZenzaWatch/compare/fix-videoinfo-render-error...chore/migrate-unpkg-to-jsdelivr) ([#29](../issues/29))
   - 「`lit-html`のアップデート」に依存
 - [新コメントサーバーに移行](/kphrx/ZenzaWatch/compare/watch-api-data...fix/postkey-api) ([#30](../issues/30)) ([#31](../issues/31)) ([#35](../issues/35))
   - 「watch APIで得られる値の整理」に依存
@@ -40,7 +40,7 @@
     - 起動時に設定された言語を変換
     - ニコニコの言語設定が日本語の時に英語と台湾語を指定しても読み込めないので設定を上書きする)
 - [ニコレポで[Zen]ボタンなしで開く機能が効かなくなったのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/override-watch-link)
-- [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel)
+- [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel) ([#32](../issues/32))
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
 - [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34)) ([#37](../issues/37))
   - Smileサーバー関連のコードの削除
