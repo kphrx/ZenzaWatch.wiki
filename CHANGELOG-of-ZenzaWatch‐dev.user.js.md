@@ -34,7 +34,7 @@
 - [ウィンドウサイズを変更した時などのヘッダーの高さの計算がズレていたのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/calc-overlay-video-info-header)
 - [`lit`をUNPKGからではなくjsDelivr(esm.run)から読み込むように変更](/kphrx/ZenzaWatch/compare/fix-videoinfo-render-error...chore/migrate-unpkg-to-jsdelivr)
   - 「`lit-html`のアップデート」に依存
-- [新コメントサーバーに移行](/kphrx/ZenzaWatch/compare/watch-api-data...fix/postkey-api) ([#35](../issues/30)) ([#35](../issues/31)) ([#35](../issues/35))
+- [新コメントサーバーに移行](/kphrx/ZenzaWatch/compare/watch-api-data...fix/postkey-api) ([#30](../issues/30)) ([#31](../issues/31)) ([#35](../issues/35))
   - 「watch APIで得られる値の整理」に依存
   - 言語コードのフォーマットが変わってるので修正
     - 起動時に設定された言語を変換
