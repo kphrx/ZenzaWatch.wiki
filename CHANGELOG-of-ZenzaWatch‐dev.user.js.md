@@ -30,7 +30,7 @@
   - マイページで「マイリスト」と「あとで見る」を行き来した時に「シャッフル再生」ボタンが表示されないことがある問題の修正
   - 動画一覧に「シャッフル再生」ボタンの追加
 - [死んでいる古い画像を修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/blank-image)
-- [Safariでコントロールバーの設定ボタン等が表示外になる問題を修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/in-safari-wrong-line-break-of-video-control-bar)
+- [Safariでコントロールバーの設定ボタン等が表示外になる問題を修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/in-safari-wrong-line-break-of-video-control-bar) ([#26](../issues/26))
 - [ウィンドウサイズを変更した時などのヘッダーの高さの計算がズレていたのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/calc-overlay-video-info-header)
 - [`lit`をUNPKGからではなくjsDelivr(esm.run)から読み込むように変更](/kphrx/ZenzaWatch/compare/fix-videoinfo-render-error...chore/migrate-unpkg-to-jsdelivr) ([#29](../issues/29))
   - 「`lit-html`のアップデート」に依存
