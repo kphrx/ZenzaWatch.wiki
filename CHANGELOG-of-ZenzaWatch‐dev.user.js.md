@@ -49,3 +49,4 @@
   - `Array.prototype.toSorted()` のために Chrome >=110, Firefox >=115 をサポート
     - 過去バージョンでは `toSorted` をサポートするために [zenza-core-js.user.js](https://gist.github.com/kphrx/477fed73eb8446f9881fd9a6011b080a) が必要
   - dmc.nico の画質選択を正規表現ではなくメタデータラベルから選択する
+- [ニコニコガレージでZenzaWatchを動作するように直す](/segabito/ZenzaWatch/compare/master...kphrx:fix/niconico-garage-url)
