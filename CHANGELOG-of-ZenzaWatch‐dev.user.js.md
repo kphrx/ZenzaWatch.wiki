@@ -9,6 +9,7 @@
 - [watch APIで得られる値の整理](/segabito/ZenzaWatch/compare/master...kphrx:watch-api-data)
   - 「シークバーにサムネイルを表示する」機能の回復 ([#11](../issues/11), [#19](../issues/19))
   - 「無料期間の切れた動画はdアニメの映像を流す」機能のために紐付きを確認するAPIを叩くようにする ([#7](../issues/7))
+  - '24-08-05からの新動画ページの応答に対応 ([#41](../issues/41))
 - [`lit-html`のアップデート](/segabito/ZenzaWatch/compare/master...kphrx:fix-videoinfo-render-error)
 - [コメントの「入力時に一時停止」が変更できない問題の修正](/segabito/ZenzaWatch/compare/master...kphrx:fix-comment-input-auto-pause)
 - [MylistPocketで強調表示したものをZenzaWatchのプレイリストで示す機能の回復](/segabito/ZenzaWatch/compare/master...kphrx:fix-playlist-mylistpocket-fav)
@@ -20,7 +21,7 @@
 - [「続きから再生」オプションの追加](/segabito/ZenzaWatch/compare/master...kphrx:resume-start) ([#25](../issues/25))
   - 「ニコられた」「ニコった」の[コメント時間から再生]などで開始時間が指定されてるURLの時にそこから再生するように変更
   - ZenzaWatchの直近5つ分の停止位置と公式で保持されている停止位置の区別がつくように見た目の変更
-- [niconico Darkmodeと併用時にコメント入力欄の文字が見えづらい問題の修正](/segabito/ZenzaWatch/compare/master...kphrx:fix-comment-input-with-niconico-darkmode) ([AyumuNekozuki/niconico-darkmode#111](/AyumuNekozuki/niconico-darkmode/issues/111))
+- ~[niconico Darkmodeと併用時にコメント入力欄の文字が見えづらい問題の修正](/segabito/ZenzaWatch/compare/master...kphrx:fix-comment-input-with-niconico-darkmode) ([AyumuNekozuki/niconico-darkmode#111](/AyumuNekozuki/niconico-darkmode/issues/111))~
 - [[segabito/ZenzaWatch#26](h/segabito/ZenzaWatch/pull/26)] 簡易検索に利用する検索APIをコンテンツ検索APIからスナップショット検索APIに置き換え
 - [動画説明で視認しづらい文字を見やすくするために影をつける](/segabito/ZenzaWatch/compare/master...kphrx:video-desc-test-shadow)
 - [諸機能のシリーズへのリンクに対応](/segabito/ZenzaWatch/compare/master...kphrx:add-to-playlist-from-series-link)
@@ -36,9 +37,10 @@
   - 「`lit-html`のアップデート」に依存
 - [新コメントサーバーに移行](/kphrx/ZenzaWatch/compare/watch-api-data...fix/postkey-api) ([#30](../issues/30)) ([#31](../issues/31)) ([#35](../issues/35))
   - 「watch APIで得られる値の整理」に依存
-  - 言語コードのフォーマットが変わってるので修正
-    - 起動時に設定された言語を変換
-    - ニコニコの言語設定が日本語の時に英語と台湾語を指定しても読み込めないので設定を上書きする)
+  - ~言語コードのフォーマットが変わってるので修正~
+    - ~起動時に設定された言語を変換~
+    - ~ニコニコの言語設定が日本語の時に英語と台湾語を指定しても読み込めないので設定を上書きする)~
+
 - [ニコレポで[Zen]ボタンなしで開く機能が効かなくなったのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/override-watch-link)
 - [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel) ([#32](../issues/32))
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
@@ -50,3 +52,4 @@
     - 過去バージョンでは `toSorted` をサポートするために [zenza-core-js.user.js](https://gist.github.com/kphrx/477fed73eb8446f9881fd9a6011b080a) が必要
   - dmc.nico の画質選択を正規表現ではなくメタデータラベルから選択する
 - [ニコニコガレージでZenzaWatchを動作するように直す](/segabito/ZenzaWatch/compare/master...kphrx:fix/niconico-garage-url)
+- ['24-08-05の普及後の動画ページの動作修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/new-player-override)
