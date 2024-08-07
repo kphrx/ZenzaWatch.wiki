@@ -40,6 +40,7 @@
   - ~言語コードのフォーマットが変わってるので修正~
     - ~起動時に設定された言語を変換~
     - ~ニコニコの言語設定が日本語の時に英語と台湾語を指定しても読み込めないので設定を上書きする)~
+      - '24-08-05のレスポンスで言語情報だけを得られないのでちょっと考える必要あり
 
 - [ニコレポで[Zen]ボタンなしで開く機能が効かなくなったのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/override-watch-link)
 - [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel) ([#32](../issues/32))
