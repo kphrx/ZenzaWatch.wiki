@@ -22,6 +22,7 @@
   - 「ニコられた」「ニコった」の[コメント時間から再生]などで開始時間が指定されてるURLの時にそこから再生するように変更
   - ZenzaWatchの直近5つ分の停止位置と公式で保持されている停止位置の区別がつくように見た目の変更
 - ~[niconico Darkmodeと併用時にコメント入力欄の文字が見えづらい問題の修正](/segabito/ZenzaWatch/compare/master...kphrx:fix-comment-input-with-niconico-darkmode) ([AyumuNekozuki/niconico-darkmode#111](/AyumuNekozuki/niconico-darkmode/issues/111))~
+  - niconico Darkmode は終了したため対応を削除し新動画ページで透過されるようになったinputに白背景を強制 ([#43](../issues/43))
 - [[segabito/ZenzaWatch#26](h/segabito/ZenzaWatch/pull/26)] 簡易検索に利用する検索APIをコンテンツ検索APIからスナップショット検索APIに置き換え
 - [動画説明で視認しづらい文字を見やすくするために影をつける](/segabito/ZenzaWatch/compare/master...kphrx:video-desc-test-shadow)
 - [諸機能のシリーズへのリンクに対応](/segabito/ZenzaWatch/compare/master...kphrx:add-to-playlist-from-series-link)
