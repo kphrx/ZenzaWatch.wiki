@@ -57,4 +57,5 @@
 - ['24-08-05の復旧後の動画ページの動作修正](/kphrx/ZenzaWatch/compare/watch-api-data...fix/new-player-override) ([#41](../issues/41))
   - 動画ページの判定とフルスクリーンの挙動の修正 ([#42](../issues/42))
   - 新動画ページで透過されるようになったinputに白背景を強制 ([#43](../issues/43))
+- [コメントスレッドフィルター機能](/kphrx/ZenzaWatch/compare/fix/postkey-api...feat/remove-merged-comments) ([#40](../issues/40))
 - [コメント削除](/kphrx/ZenzaWatch/compare/fix/postkey-api...feat/comment-deletion) ([#38](../issues/38))
