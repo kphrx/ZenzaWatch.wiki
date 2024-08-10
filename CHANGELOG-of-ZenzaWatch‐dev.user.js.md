@@ -53,5 +53,6 @@
     - 過去バージョンでは `toSorted` をサポートするために [zenza-core-js.user.js](https://gist.github.com/kphrx/477fed73eb8446f9881fd9a6011b080a) が必要
   - dmc.nico の画質選択を正規表現ではなくメタデータラベルから選択する
 - [ニコニコガレージでZenzaWatchを動作するように直す](/segabito/ZenzaWatch/compare/master...kphrx:fix/niconico-garage-url)
-- ['24-08-05の普及後の動画ページの動作修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/new-player-override) ([#42](../issues/42))
+- ['24-08-05の普及後の動画ページの動作修正](/kphrx/ZenzaWatch/compare/watch-api-data...fix/new-player-override) ([#41](../issues/41))
+  - 動画ページの判定とフルスクリーンの挙動の修正 ([#42](../issues/42))
 - [コメント削除](/kphrx/ZenzaWatch/compare/fix/postkey-api...feat/comment-deletion) ([#38](../issues/38))
