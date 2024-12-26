@@ -59,3 +59,4 @@
   - 新動画ページで透過されるようになったinputに白背景を強制 ([#43](../issues/43))
 - [コメントスレッドフィルター機能](/kphrx/ZenzaWatch/compare/fix/postkey-api...feat/remove-merged-comments) ([#40](../issues/40))
 - [コメント削除](/kphrx/ZenzaWatch/compare/fix/postkey-api...feat/comment-deletion) ([#38](../issues/38))
+- [ニコるを一般会員でも使えるようにする](/segabito/ZenzaWatch/compare/master...kphrx:fix/enable-nicoru-for-non-premium-users)
