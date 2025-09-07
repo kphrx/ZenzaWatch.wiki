@@ -1,4 +1,4 @@
-_This changelog is based on version [2.6.3-fix-playlist.47](../releases/tag/zenzawatch-2.6.3-fix-playlist.49)_
+_This changelog is based on version [2.6.3-fix-playlist.49](../releases/tag/zenzawatch-2.6.3-fix-playlist.49)_
 
 [Install link](../raw/playlist-deploy/dist/ZenzaWatch-dev.user.js)
 
