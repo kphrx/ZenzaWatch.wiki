@@ -1,5 +1,8 @@
+_This changelog is based on version [2.6.3-fix-playlist.47](../releases/tag/zenzawatch-2.6.3-fix-playlist.47)_
+
 [Install link](../raw/playlist-deploy/dist/ZenzaWatch-dev.user.js)
 
+## CHANGES
 - [[segabito/ZenzaWatch#25](/segabito/ZenzaWatch/pull/25)] 廃止されたコンテンツ検索API等の代わりにplaylist APIを叩くように変更
 - [[segabito/ZenzaWatch#24](/segabito/ZenzaWatch/pull/24)] マイページ/ユーザーページのURLの変更を維持するように変更
 - [設定のインポートができない問題を修正](/segabito/ZenzaWatch/compare/master...kphrx:fix-import-json)
@@ -44,6 +47,7 @@
       - '24-08-05のレスポンスで言語情報だけを得られないのでちょっと考える必要あり
 
 - [ニコレポで[Zen]ボタンなしで開く機能が効かなくなったのを修正](/segabito/ZenzaWatch/compare/master...kphrx:fix/override-watch-link)
+  - ランキングページで動画サムネイル上にかぶる形で設置されているボタンと干渉しないように
 - [マウスホイールのイベントに`NaN`が混ざっても適切に処理する](/segabito/ZenzaWatch/compare/master...kphrx:fix/mouse-wheel) ([#32](../issues/32))
   - `deltaY`が`0`か`NaN`の時に下げる方が勝たないようにする
 - [新動画サーバー(Domand)への対応](/kphrx/ZenzaWatch/compare/watch-api-data...feat/new-media-server-domand) ([#34](../issues/34)) ([#37](../issues/37))
@@ -53,6 +57,8 @@
   - `Array.prototype.toSorted()` のために Chrome >=110, Firefox >=115 をサポート
     - 過去バージョンでは `toSorted` をサポートするために [zenza-core-js.user.js](https://gist.github.com/kphrx/477fed73eb8446f9881fd9a6011b080a) が必要
   - dmc.nico の画質選択を正規表現ではなくメタデータラベルから選択する
+  - dAnimeにリンクされた動画情報に置き換えた時の不整合の修正 ([#45](../issues/45))
+  - HLS で使われるようになった `.cmf{a,v}` の断片ファイルを hls.js に食わせた時に info ログを出力し続けるのを抑える
 - [ニコニコガレージでZenzaWatchを動作するように直す](/segabito/ZenzaWatch/compare/master...kphrx:fix/niconico-garage-url)
 - ['24-08-05の復旧後の動画ページの動作修正](/kphrx/ZenzaWatch/compare/watch-api-data...fix/new-player-override) ([#41](../issues/41))
   - 動画ページの判定とフルスクリーンの挙動の修正 ([#42](../issues/42))
@@ -60,3 +66,5 @@
 - [コメントスレッドフィルター機能](/kphrx/ZenzaWatch/compare/fix/postkey-api...feat/remove-merged-comments) ([#40](../issues/40))
 - [コメント削除](/kphrx/ZenzaWatch/compare/fix/postkey-api...feat/comment-deletion) ([#38](../issues/38))
 - [ニコるを一般会員でも使えるようにする](/segabito/ZenzaWatch/compare/master...kphrx:fix/enable-nicoru-for-non-premium-users)
+- [タグ編集APIをv2に対応](/kphrx/ZenzaWatch/compare/watch-api-data...fix/tags-api-v2)
+  - コメントの取得や投稿、削除のように `editKey` が必要に
